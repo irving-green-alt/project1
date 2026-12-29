@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 1020" role="img" aria-label="project1 开发全链路 SOP 流程图">
+  <style>
+    .bg{fill:#ffffff}
+    .node{stroke-width:1.5}
+    .done{fill:#e0f2f1;stroke:#00796b}
+    .review{fill:#e3f2fd;stroke:#1565c0}
+    .dev{fill:#f3e5f5;stroke:#7b1fa2}
+    .ship{fill:#fff3e0;stroke:#e65100}
+    .retro{fill:#e8f5e9;stroke:#2e7d32}
+    .gate{fill:#fffde7;stroke:#f9a825;stroke-width:1.5}
+    .title{font-family:sans-serif;font-size:17px;font-weight:700;fill:#0f172a;text-anchor:middle}
+    .sub{font-family:sans-serif;font-size:10.5px;fill:#64748b;text-anchor:middle}
+    .nt{font-family:sans-serif;font-size:13px;font-weight:600;fill:#0f172a;text-anchor:middle}
+    .ns{fill:#475569;font-weight:400}
+    .gate-t{font-family:sans-serif;font-size:11.5px;font-weight:700;fill:#5d4037;text-anchor:middle}
+    .lab{font-family:sans-serif;font-size:10px;fill:#64748b}
+    .yes{font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#15803d}
+    .no{font-family:sans-serif;font-size:10px;font-weight:700;fill:#b45309}
+    .lg{font-family:sans-serif;font-size:9.5px;fill:#475569}
+    .arr{fill:#64748b}
+    .loop{fill:none;stroke:#94a3b8;stroke-width:1.6}
+    .feedback{fill:none;stroke:#64748b;stroke-width:1.6;stroke-dasharray:7 5}
+    .chip{stroke-width:1}
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="680" height="1020"/>
+  <text class="title" x="340" y="28">project1 · 开发全链路 SOP</text>
+  <text class="sub" x="340" y="49">阶段 0–8 · 门禁即关卡 · 每晚 1h / 周末 2h</text>
+
+  <!-- 阶段 0-8 -->
+  <rect class="node done" x="180" y="64" width="320" height="56" rx="10"/>
+  <text class="nt" x="340" y="88"><tspan x="340" dy="0">0 立项 + 技术选型</tspan><tspan x="340" dy="17" font-size="9.5" class="ns">已完成 · Flask + Jinja2 + SQLite</tspan></text>
+
+  <rect class="node review" x="180" y="148" width="320" height="56" rx="10"/>
+  <text class="nt" x="340" y="172"><tspan x="340" dy="0">1 需求评审</tspan><tspan x="340" dy="17" font-size="9.5" class="ns">你主导 · 产出 01-PRD.md · 门禁 DoR</tspan></text>
+
+  <rect class="node review" x="180" y="302" width="320" height="56" rx="10"/>
+  <text class="nt" x="340" y="326"><tspan x="340" dy="0">2 技术评审（设计）</tspan><tspan x="340" dy="17" font-size="9.5" class="ns">我主持 · 产出 02-技术方案.md</tspan></text>
+
+  <rect class="node dev" x="180" y="386" width="320" height="56" rx="10"/>
+  <text class="nt" x="340" y="410"><tspan x="340" dy="0">3 任务拆解</tspan><tspan x="340" dy="17" font-size="9.5" class="ns">你主导 · 每任务 ≤2h 可验收</tspan></text>
+
+  <rect class="node dev" x="180" y="470" width="320" height="56" rx="10"/>
+  <text class="nt" x="340" y="494"><tspan x="340" dy="0">4 开发</tspan><tspan x="340" dy="17" font-size="9.5" class="ns">feat 分支 · 自测通过再提交</tspan></text>
+
+  <rect class="node dev" x="180" y="554" width="320" height="56" rx="10"/>
+  <text class="nt" x="340" y="578"><tspan x="340" dy="0">5 代码评审</tspan><tspan x="340" dy="17" font-size="9.5" class="ns">我 review · 无 blocker 才合并</tspan></text>
+
+  <rect class="node ship" x="180" y="708" width="320" height="56" rx="10"/>
+  <text class="nt" x="340" y="732"><tspan x="340" dy="0">6 测试</tspan><tspan x="340" dy="17" font-size="9.5" class="ns">pytest + 验收清单 + 回归</tspan></text>
+
+  <rect class="node ship" x="180" y="792" width="320" height="56" rx="10"/>
+  <text class="nt" x="340" y="816"><tspan x="340" dy="0">7 发布</tspan><tspan x="340" dy="17" font-size="9.5" class="ns">回滚方案 + 冒烟 + tag</tspan></text>
+
+  <rect class="node retro" x="180" y="876" width="320" height="56" rx="10"/>
+  <text class="nt" x="340" y="900"><tspan x="340" dy="0">8 复盘</tspan><tspan x="340" dy="17" font-size="9.5" class="ns">1 条可执行改进 · 回流到下一轮</tspan></text>
+
+  <!-- 门禁 -->
+  <polygon class="gate" points="230,252 340,226 450,252 340,278"/>
+  <text class="gate-t" x="340" y="256">DoR 达成？</text>
+  <polygon class="gate" points="230,658 340,632 450,658 340,684"/>
+  <text class="gate-t" x="340" y="662">无 blocker？</text>
+
+  <!-- 步骤箭头 -->
+  <polygon class="arr" points="337,120 343,120 343,136 347,136 340,146 333,136 337,136"/>
+  <polygon class="arr" points="337,204 343,204 343,214 347,214 340,224 333,214 337,214"/>
+  <polygon class="arr" points="337,278 343,278 343,290 347,290 340,300 333,290 337,290"/>
+  <polygon class="arr" points="337,358 343,358 343,374 347,374 340,384 333,374 337,374"/>
+  <polygon class="arr" points="337,442 343,442 343,458 347,458 340,468 333,458 337,458"/>
+  <polygon class="arr" points="337,526 343,526 343,542 347,542 340,552 333,542 337,542"/>
+  <polygon class="arr" points="337,610 343,610 343,620 347,620 340,630 333,620 337,620"/>
+  <polygon class="arr" points="337,684 343,684 343,696 347,696 340,706 333,696 337,696"/>
+  <polygon class="arr" points="337,764 343,764 343,780 347,780 340,790 333,780 337,780"/>
+  <polygon class="arr" points="337,848 343,848 343,864 347,864 340,874 333,864 337,864"/>
+
+  <!-- 退回 / 回流 -->
+  <path class="loop" d="M230 252 L104 252 L104 176 L168 176" marker-end="url(#arrow)"/>
+  <path class="loop" d="M230 658 L104 658 L104 498 L168 498" marker-end="url(#arrow)"/>
+  <path class="feedback" d="M340 932 L340 966 L620 966 L620 176 L512 176" marker-end="url(#arrow)"/>
+
+  <!-- 分支标注 -->
+  <text class="no" x="92" y="224" text-anchor="end">否 · 改 PRD</text>
+  <text class="yes" x="358" y="294">是</text>
+  <text class="yes" x="358" y="700">是</text>
+  <text class="no" x="92" y="592" text-anchor="end">否 · 按意见修改</text>
+  <text class="lab" x="608" y="560" text-anchor="end">复盘回流 · 改进</text>
+
+  <!-- 图例 -->
+  <g id="legend">
+    <rect class="chip review" x="40" y="994" width="10" height="10" rx="2"/>
+    <text class="lg" x="54" y="1002.5">评审</text>
+    <rect class="chip dev" x="84" y="994" width="10" height="10" rx="2"/>
+    <text class="lg" x="98" y="1002.5">开发</text>
+    <rect class="chip ship" x="128" y="994" width="10" height="10" rx="2"/>
+    <text class="lg" x="142" y="1002.5">测试/发布</text>
+    <rect class="chip retro" x="200" y="994" width="10" height="10" rx="2"/>
+    <text class="lg" x="214" y="1002.5">立项/复盘</text>
+  </g>
+</svg>
