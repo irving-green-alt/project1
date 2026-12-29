@@ -153,5 +153,5 @@ flowchart LR
 ## 7. 当前进度
 
 - 已完成：阶段 0 技术选型评审（含 PoC）、阶段 1 需求评审（v1.1）、阶段 2 设计评审（v1.0）、阶段 3 任务拆解（T00–T14，原型草图已补）。
-- 下一步：阶段 4 开发——先做 T00（Git 身份 + 首次提交），再 T01 工程骨架。
-- 待办：配置 Git 身份与 GitHub 远端（等主人提供 GitHub 用户名）；首次 commit 未打。
+- 下一步：阶段 4 开发——T00 本地部分已完成（身份 + 首次提交 `e1dd1b4` + origin），待 GitHub 建空仓库并 push；再 T01 工程骨架。
+- 待办：GitHub 建空仓库 `project1`（不勾 README）→ `git push -u origin main`。
