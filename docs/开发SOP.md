@@ -152,6 +152,6 @@ flowchart LR
 
 ## 7. 当前进度
 
-- 已完成：阶段 0 技术选型评审（含 PoC）、阶段 1 需求评审（v1.1）、阶段 2 设计评审（v1.0）、阶段 3 任务拆解（T00–T14，原型草图已补）。
-- 下一步：阶段 4 开发——T00 本地部分已完成（身份 + 首次提交 `e1dd1b4` + origin），待 GitHub 建空仓库并 push；再 T01 工程骨架。
-- 待办：GitHub 建空仓库 `project1`（不勾 README）→ `git push -u origin main`。
+- 已完成：阶段 0 技术选型评审（含 PoC）、阶段 1 需求评审（v1.1）、阶段 2 设计评审（v1.0）、阶段 3 任务拆解（T00–T14，原型草图已补）；T00 Git 身份 + 首次提交 + GitHub 推送已完成（main HEAD `a78a531`）。
+- 下一步：阶段 4 开发——T01 工程骨架（uv + Flask 最小应用）。
+- 已解决：GitHub 仓库 https://github.com/irving-green-alt/project1 已建，`main` 已推送；git 走本地 Clash 代理 `127.0.0.1:7897`。
